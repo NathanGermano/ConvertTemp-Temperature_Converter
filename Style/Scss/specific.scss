@@ -1,0 +1,77 @@
+@use './colors.scss' as c;
+
+.resultWrapp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: c.$purple;
+    color: c.$white;
+    width: 15rem;
+    height: 3rem;
+    border-radius: 1rem;
+}
+
+.converter{
+    background-color: c.$white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 35rem;
+    height: 30rem;
+    border-radius: 2rem;
+    padding: 2rem;
+    gap: 1rem;
+}
+
+.selects, .insertValue{
+    outline: none;
+    height: 4rem;
+    width: 31rem;
+    border-radius: .70rem;
+    background-color: transparent;
+    border: 1.5px solid c.$brown;
+    padding-left: 1rem;
+    font-size: 1rem;
+    &:hover{
+        border: 2.5px solid c.$darkPurple;
+        transition: 100ms linear;
+    }
+}
+
+.buttonSwitch{
+    width: 3.5rem;
+    height: 3.5rem;
+    border: 0px solid;
+    background-color: c.$purple;
+    border-radius: 5rem;
+    cursor: pointer;
+
+    &:hover{
+        background-color: c.$darkPurple;
+        transition: 200ms;
+    }
+
+    .fa-solid{
+        margin-top: 5px;
+        color: c.$white;
+        font-size: 1.1rem;
+    }
+}
+
+.buttonConvert{
+    background-color: c.$purple;
+    color: c.$white;
+    height: 2.7rem;
+    width: 9rem;
+    border: 0px solid ;
+    border-radius: 5rem;
+    font-size: 1rem;
+    cursor: pointer;
+
+    &:hover{
+        background-color: c.$darkPurple;
+        transition: 200ms;
+    }
+}
+

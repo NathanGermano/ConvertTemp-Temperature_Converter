@@ -1,0 +1,14 @@
+{
+  "name": "converter",
+  "version": "1.0.0",
+  "description": "Simple temperature converter",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch Style/Scss/style.scss:Style/Css/style.css"
+  },
+  "author": "nathan",
+  "license": "ISC",
+  "dependencies": {
+    "is-sorted": "^1.0.5"
+  }
+}

@@ -1,0 +1,19 @@
+@media (max-width: 567px) {
+    .converter{
+        width: 25rem;
+    }
+    
+.selects, .insertValue{
+    width: 20rem;
+}
+}
+
+@media (max-width: 404px) {
+    .converter{
+        width: 18rem;
+    }
+    
+.selects, .insertValue{
+    width: 15rem;
+}
+}
